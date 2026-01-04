@@ -1,0 +1,38 @@
+# Core Dependencies
+falkordb==1.0.7
+redis==5.0.1
+
+# NLP Libraries
+spacy==3.8.3
+transformers==4.47.1
+torch==2.5.1
+sentence-transformers==3.3.1
+
+# Data Collection
+requests==2.31.0
+python-dotenv==1.0.0
+
+# Data Processing
+pandas==2.1.4
+numpy==1.26.4
+
+# Web Framework
+streamlit==1.40.2
+flask==3.0.0
+
+# Visualization
+plotly==5.18.0
+networkx==3.2.1
+matplotlib==3.8.2
+
+# Testing
+pytest==7.4.3
+pytest-cov==4.1.0
+
+# Code Quality
+black==23.12.1
+flake8==7.0.0
+
+# Utilities
+tqdm==4.66.1
+pyyaml==6.0.1
